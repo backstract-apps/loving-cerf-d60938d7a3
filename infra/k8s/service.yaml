@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: loving-cerf-d60938d7a3-srv
+spec:
+  selector:
+    app: loving-cerf-d60938d7a3
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
